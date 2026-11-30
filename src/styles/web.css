@@ -17,14 +17,14 @@
     --ip-muted: #9aa8d0;
     --ip-border: rgba(229, 244, 255, 0.12);
     --ip-input-border: #5a6791;
-    --ip-hover-bg: rgba(229, 244, 255, 0.06);
+    --ip-hover-bg: rgba(143, 159, 194, 0.16);
     --ip-kicker: #19c3d9;
 
     --ip-accent: #17d984;
     --ip-accent-strong: #0cf293;
-    --ip-accent-hover: #0cf293;
+    --ip-accent-hover: #8f9fc2;
     --ip-on-accent: #04121f;
-    --ip-on-accent-hover: #04121f;
+    --ip-on-accent-hover: #0d1440;
 
     --ip-success: #2ee6a6;
     --ip-success-hover: #4be3a4;
@@ -64,15 +64,15 @@
     --ip-muted: #5a6d92;
     --ip-border: #d8dde7;
     --ip-input-border: #8a8f9c;
-    --ip-hover-bg: #eef2fa;
+    --ip-hover-bg: rgba(143, 159, 194, 0.18);
     --ip-kicker: #067a52;
 
-    /* Dark text on the mid green; white on the darker hover green. */
+    /* Dark text on the periwinkle hover fill in both themes. */
     --ip-accent: #12b979;
     --ip-accent-strong: #067a52;
-    --ip-accent-hover: #067a52;
+    --ip-accent-hover: #8f9fc2;
     --ip-on-accent: #04121f;
-    --ip-on-accent-hover: #ffffff;
+    --ip-on-accent-hover: #0d1440;
 
     --ip-success: #087a51;
     --ip-success-hover: #06623f;
@@ -176,7 +176,9 @@ a {
 }
 
 a:hover {
-    color: var(--ip-text);
+    text-decoration: underline;
+    text-decoration-color: var(--ip-accent-hover);
+    text-decoration-thickness: 2px;
 }
 
 :focus-visible {
@@ -403,7 +405,9 @@ body.quiet-spark .web-header::after {
 }
 
 .web-header__brand:hover {
-    color: var(--ip-accent-strong);
+    color: var(--ip-text);
+    text-decoration: underline;
+    text-decoration-color: var(--ip-accent-hover);
 }
 
 .web-header__mark {
@@ -443,7 +447,10 @@ body.quiet-spark .web-header::after {
 
 .web-header__nav a:hover {
     background: var(--ip-hover-bg);
-    color: var(--ip-accent-strong);
+    color: var(--ip-text);
+    text-decoration: underline;
+    text-decoration-color: var(--ip-accent-hover);
+    text-decoration-thickness: 2px;
 }
 
 .web-header__cta {
@@ -495,6 +502,10 @@ body.quiet-spark .web-header::after {
     white-space: nowrap;
 }
 
+.web-header__btn:hover {
+    text-decoration: none;
+}
+
 .web-header__btn--ghost {
     border: 1px solid var(--ip-border);
     background: transparent;
@@ -502,8 +513,11 @@ body.quiet-spark .web-header::after {
 }
 
 .web-header__btn--ghost:hover {
-    border-color: var(--ip-accent-strong);
-    color: var(--ip-accent-strong);
+    border-color: var(--ip-accent-hover);
+    background: var(--ip-hover-bg);
+    color: var(--ip-text);
+    text-decoration: underline;
+    text-decoration-color: var(--ip-accent-hover);
 }
 
 .web-header__btn--solid {
@@ -524,16 +538,21 @@ body.quiet-spark .web-header::after {
     justify-content: center;
     width: 40px;
     height: 40px;
-    border: 1px solid var(--ip-border);
+    border: 1px solid rgba(255, 255, 255, 0.55);
     border-radius: 10px;
     background: var(--ip-elevated);
     color: var(--ip-text);
     cursor: pointer;
 }
 
+[data-theme="light"] .web-theme-toggle {
+    border-color: var(--ip-border);
+}
+
 .web-theme-toggle:hover {
-    border-color: var(--ip-accent-strong);
-    color: var(--ip-accent-strong);
+    border-color: var(--ip-accent-hover);
+    background: var(--ip-accent-hover);
+    color: var(--ip-on-accent-hover);
 }
 
 /* The old rule removed the outline here; keyboard users need it back. */
@@ -583,6 +602,10 @@ body.quiet-spark .web-header::after {
     transform: translateY(1px);
 }
 
+.btn:hover {
+    text-decoration: none;
+}
+
 .btn-sm {
     padding: 6px 10px;
     border-radius: 7px;
@@ -618,7 +641,8 @@ body.quiet-spark .web-header::after {
 }
 
 .btn-secondary:hover {
-    border-color: var(--ip-accent-strong);
+    border-color: var(--ip-accent-hover);
+    background: var(--ip-hover-bg);
     color: var(--ip-text);
 }
 
@@ -653,9 +677,9 @@ body.quiet-spark .web-header::after {
 }
 
 .btn-warning:hover {
-    border-color: var(--ip-accent);
-    background: var(--ip-accent);
-    color: var(--ip-on-accent);
+    border-color: var(--ip-accent-hover);
+    background: var(--ip-accent-hover);
+    color: var(--ip-on-accent-hover);
 }
 
 .theme_btn {
@@ -678,9 +702,10 @@ body.quiet-spark .web-header::after {
 
 .theme_btn:hover,
 .theme_btn:focus {
-    border-color: var(--ip-accent-strong);
-    background: transparent;
-    color: var(--ip-accent-strong);
+    border-color: var(--ip-accent-hover);
+    background: var(--ip-accent-hover);
+    color: var(--ip-on-accent-hover);
+    text-decoration: none;
 }
 
 .scroll-top {
@@ -960,7 +985,9 @@ body.quiet-spark .web-header::after {
 }
 
 .footer_area .cta_list li a:hover {
-    color: var(--ip-accent-strong);
+    color: var(--ip-accent-hover);
+    text-decoration: underline;
+    text-decoration-color: var(--ip-accent-hover);
 }
 
 .footer_area .copy_right {
@@ -1028,7 +1055,10 @@ body.quiet-spark .web-header::after {
 }
 
 .page-breadcrumb a:hover {
-    color: var(--ip-accent-strong);
+    color: var(--ip-text);
+    text-decoration: underline;
+    text-decoration-color: var(--ip-accent-hover);
+    text-decoration-thickness: 2px;
 }
 
 /* --------------------------------------------------------------------------

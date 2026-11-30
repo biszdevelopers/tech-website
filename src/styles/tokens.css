@@ -59,6 +59,8 @@
 
     --color-focus: #067a52;
     --color-nav-focus: #0cf293;
+    /* Hover highlight: used for link underlines, rings and button fills. */
+    --color-hover: #8f9fc2;
     --color-highlight: #fff3a3;
     --color-highlight-ink: #1a1a1a;
     --color-selection-bg: #fff3a3;
@@ -121,6 +123,7 @@
     --color-ink-on-accent: #04121f;
 
     --color-focus: #7ef0c0;
+    --color-hover: #8f9fc2;
     --color-highlight: rgba(255, 221, 87, 0.22);
     --color-highlight-ink: #ffe58a;
     --color-selection-bg: #4a3f00;
@@ -166,6 +169,7 @@
         --color-ink-on-accent: #04121f;
 
         --color-focus: #7ef0c0;
+        --color-hover: #8f9fc2;
         --color-highlight: rgba(255, 221, 87, 0.22);
         --color-highlight-ink: #ffe58a;
         --color-selection-bg: #4a3f00;

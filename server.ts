@@ -415,7 +415,6 @@ app.get("/sitemap.xml", async (ctx) => {
         add(`/${config.id}`);
         for (const strand of config.strands) add(`/${config.id}/${strand.slug}`);
     }
-    add("/docs");
     add("/web");
     add("/web/plan");
     for (const tool of tools) add(tool.path, tool.updatedAt);
